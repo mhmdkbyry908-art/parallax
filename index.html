@@ -7,15 +7,18 @@
     <title>Document</title>
     <link rel="stylesheet" href="src/assets/css/master.css">
     <link rel="stylesheet" href="src/assets/css/public.css">
+    <link rel="stylesheet" href="src/icon/style.css">
+    <link rel="stylesheet" href="src/fonts/Playfair_Display/PlayfairDisplay-Italic-VariableFont_wght.ttf">
+    <link rel="stylesheet" href="src/fonts/Playfair_Display/PlayfairDisplay-VariableFont_wght.ttf">
 </head>
 
 <body>
     <div class="cs"></div>
     <div class="cl"></div>
     <header class="menu">
-        <span>mamad</span>
-        <span>kabiri</span>
-        <span>arash</span>
+        <span class="icon"></span>
+        <span>the privy</span>
+        <span>3D Map</span>
     </header>
     <section class="back">
         <video src="src/video/ribbons.mp4" autoplay muted></video>
@@ -189,15 +192,43 @@
             </div>
         </div>
     </section>
-    <footer>
-        <figure>
-            <img src="" alt="">
-        </figure>
-        <div class="icon">
-            <span></span>
-            <span></span>
-            <span></span>
-            <span></span>
+    <footer class="footer">
+        <div class="footer-top">
+            <span>PORTFOLIO / 2026</span>
+            <span>INDEPENDENT CREATIVE DEVELOPER</span>
+        </div>
+        <div class="footer-content">
+            <div class="footer-info">
+                <span class="footer-label">THE END IS JUST THE BEGINNING</span>
+                <h2>
+                    Let's create
+                    <span>something</span>
+                    extraordinary.
+                </h2>
+                <p>
+                    Designing and developing digital experiences
+                    with passion, creativity and attention to detail.
+                </p>
+                <a href="mailto:your-email@example.com" class="contact">
+                    GET IN TOUCH <span>↗</span>
+                </a>
+            </div>
+            <figure class="footer-image">
+                <img src="src/img/footer img/IMG-20260611-WA0000.jpg" alt="Mohammad Kabiri">
+            </figure>
+        </div>
+        <div class="footer-bottom">
+            <h3>MOHAMMAD <span>KABIRI.</span></h3>
+            <div class="footer-socials">
+                <a href="#" aria-label="Instagram"><span class="icon"></span></a>
+                <a href="#" aria-label="LinkedIn"><span class="icon"></span></a>
+                <a href="#" aria-label="GitHub"><span class="icon"></span></a>
+                <a href="#" aria-label="Social profile"><span class="icon"></span></a>
+                <a href="#" aria-label="Social profile"><span class="icon">﫷</span></a>
+            </div>
+            <span class="copyright">
+                © 2026 ALL RIGHTS RESERVED.
+            </span>
         </div>
     </footer>
 </body>
@@ -265,7 +296,7 @@
             h6_back.style.left = '50%'
         }
         //////////menu///////////////
-        if (scrollTop > sec2.offsetTop) menuSpan.forEach((val) => val.style.color = 'black')
+        if (scrollTop > sec2.offsetTop && scrollTop<27950) menuSpan.forEach((val) => val.style.color = 'black')
         else { menuSpan.forEach((val) => val.style.color = 'white') }
         //////////////back////////////////
         back.style.top = '-' + (scrollTop / 5) + 'px'
@@ -400,10 +431,14 @@
         cs.style.left = x + 'px'
         cl.style.top = y + 'px'
         cl.style.left = x + 'px'
-        if (scrollTop > 380) {
+        if (scrollTop > 380 && scrollTop<27950) {
             cl.style.border = '1px solid black'
             cs.style.background = 'black'
             cs.style.border = '1px solid black'
+        } else if (scrollTop > 28000) {
+            cl.style.border = '1px solid white'
+            cs.style.background = 'white'
+            cs.style.border = '1px sloid white'
         } else {
             cl.style.border = '1px solid white'
             cs.style.background = 'white'
